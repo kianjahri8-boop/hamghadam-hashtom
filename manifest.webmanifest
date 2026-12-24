@@ -1,0 +1,21 @@
+{
+  "name": "هم‌قدم هشتم — آموزش گام‌به‌گام پایه هشتم",
+  "short_name": "هم‌قدم هشتم",
+  "description": "آموزش گام‌به‌گام کتاب‌های پایه هشتم همراه با نکات کلیدی، پرسش‌های مهم، ویدیو و آزمون ۱۰ سؤالی.",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f5f7fb",
+  "theme_color": "#2f6fed",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

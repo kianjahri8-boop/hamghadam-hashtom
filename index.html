@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2f6fed" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e1322" media="(prefers-color-scheme: dark)">
+<title>هم‌قدم هشتم — آموزش گام‌به‌گام پایه هشتم</title>
+<meta name="description" content="آموزش جامع و گام‌به‌گام کتاب‌های پایه هشتم (فارسی، عربی، علوم و ریاضی) همراه با نکات کلیدی، پرسش‌های مهم، ویدیوی آموزشی و آزمون ۱۰ سؤالی با تصحیح خودکار">
+<meta name="keywords" content="پایه هشتم, همقدم هشتم, آموزش پایه هشتم, آزمون آنلاین, فارسی هشتم, عربی هشتم, علوم هشتم, ریاضی هشتم">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fa_IR">
+<meta property="og:title" content="هم‌قدم هشتم — آموزش گام‌به‌گام پایه هشتم">
+<meta property="og:description" content="درس‌به‌درس بخوان، نکته‌ها را مرور کن و در آزمون ۱۰ سؤالی محک بزن. کاملاً آفلاین و رایگان.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="canonical" href="https://kianjahri8-boop.github.io/hamghadam-hashtom/">
+<meta property="og:url" content="https://kianjahri8-boop.github.io/hamghadam-hashtom/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"هم‌قدم هشتم","url":"https://kianjahri8-boop.github.io/hamghadam-hashtom/","inLanguage":"fa-IR","description":"آموزش گام‌به‌گام و رایگان کتاب‌های پایه هشتم با آزمون خودکار"}</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#app">پرش به محتوای اصلی</a>
+<div class="read-progress" id="readProgress" aria-hidden="true"><i></i></div>
+
+<header class="topbar" id="topbar">
+  <a class="brand" href="#/" aria-label="خانه هم‌قدم هشتم">
+    <div class="logo">۸</div>
+    <div class="brand-text">
+      <strong>هم‌قدم هشتم</strong>
+      <span>آموزش گام‌به‌گام پایه هشتم</span>
+    </div>
+  </a>
+  <nav class="topnav" aria-label="ناوبری اصلی">
+    <a href="#/" class="topnav-link" data-nav="home">خانه</a>
+    <button class="topnav-link" id="navRandom" type="button">درس تصادفی</button>
+  </nav>
+  <div class="topbar-actions">
+    <button class="pill" id="progressPill" type="button" title="پیشرفت کلی">۰٪ پیشرفت</button>
+    <button class="icon-btn" id="themeBtn" type="button" title="حالت شب" aria-label="تغییر حالت شب و روز">🌙</button>
+  </div>
+</header>
+
+<main id="app">
+  <!-- صفحه اصلی -->
+  <section id="view-home" class="view">
+    <div class="hero">
+      <div class="hero-copy">
+        <span class="hero-eyebrow">✨ نسخهٔ آفلاین و رایگان</span>
+        <h1>سلام! امروز چی یاد بگیریم؟ 📚</h1>
+        <p>کتاب‌های پایه هشتم را درس‌به‌درس بخوان: آموزش گام‌به‌گام، نکته‌های مهم، پرسش‌های کلیدی، ویدیوی آموزشی و در پایان هر درس یک آزمون ۱۰ سؤالی.</p>
+        <div class="hero-actions">
+          <button class="btn primary" id="continueBtn">ادامه یادگیری</button>
+          <button class="btn ghost" id="randomLessonBtn">یک درس تصادفی</button>
+        </div>
+      </div>
+      <div class="hero-side">
+        <div class="ring-wrap" aria-label="پیشرفت کلی">
+          <svg class="ring" viewBox="0 0 120 120" role="img" aria-hidden="true">
+            <circle class="ring-bg" cx="60" cy="60" r="50"></circle>
+            <circle class="ring-fg" id="ringFg" cx="60" cy="60" r="50"></circle>
+          </svg>
+          <div class="ring-center"><b id="ringPct">۰٪</b><span>پیشرفت</span></div>
+        </div>
+        <div class="hero-stats" id="homeStats"></div>
+      </div>
+    </div>
+
+    <div class="section-head">
+      <h2>کتاب‌ها</h2>
+      <div class="search-wrap">
+        <span class="search-ico" aria-hidden="true">🔍</span>
+        <input id="searchInput" type="search" placeholder="جست‌وجو در درس‌ها… مثلاً کسر، فعل، سلول" aria-label="جست‌وجو در درس‌ها">
+        <kbd class="search-kbd" aria-hidden="true">/</kbd>
+      </div>
+    </div>
+    <div class="subject-grid" id="subjectGrid"></div>
+
+    <div class="section-head">
+      <h2>درس‌های موجود</h2>
+      <div class="filters" id="subjectFilters"></div>
+    </div>
+    <div class="result-count" id="resultCount"></div>
+    <div class="lesson-grid" id="lessonGrid"></div>
+
+    <div class="section-head">
+      <h2>دستاوردها</h2>
+    </div>
+    <div class="badges" id="badgeGrid"></div>
+  </section>
+
+  <!-- صفحه درس -->
+  <section id="view-lesson" class="view hidden">
+    <button class="btn ghost back-btn" id="backBtn">→ بازگشت به خانه</button>
+    <div id="lessonHeader"></div>
+
+    <div class="lesson-layout">
+      <nav class="toc card" id="lessonToc" aria-label="فهرست درس"></nav>
+      <div class="lesson-main">
+        <div class="card video-card" id="videoCard"></div>
+        <div class="card" id="lessonSteps"></div>
+        <div class="card" id="keyPoints"></div>
+        <div class="card" id="importantQuestions"></div>
+        <div class="card quiz-card" id="quizCard"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="logo small">۸</div>
+      <div><strong>هم‌قدم هشتم</strong><p>همراه روزهای درس و امتحان</p></div>
+    </div>
+    <p class="footer-note">محتوای آموزشی بر پایه کتاب‌های درسی تنظیم شده و مکمل کتاب است. پیشرفت تو فقط روی همین دستگاه ذخیره می‌شود.</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" title="بازگشت به بالا" aria-label="بازگشت به بالای صفحه">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="data/math.js"></script>
+<script src="data/science.js"></script>
+<script src="data/persian.js"></script>
+<script src="data/arabic.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

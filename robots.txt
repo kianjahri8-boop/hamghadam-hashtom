@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kianjahri8-boop.github.io/hamghadam-hashtom/sitemap.xml
